@@ -3,21 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Programme - Trail Duo Nanterre</title>
+  <title>Programme - Teahupoʻo Surf</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="bar">
-    <a class="brand" href="index.html">TRAIL<span>DUO</span></a>
+    <a class="brand" href="index.html">TEAHUPOʻO <span>SURF</span></a>
     <input type="checkbox" id="menu-toggle">
-    <label for="menu-toggle" class="burger" aria-label="Ouvrir le menu"><span></span></label>
-    <nav>
+    <label for="menu-toggle" class="burger" aria-label="Afficher ou masquer le menu">
+      <span></span>
+    </label>
+    <nav aria-label="Navigation principale">
       <ul>
         <li><a href="index.html">Présentation</a></li>
         <li><a href="evenement.html">L'événement</a></li>
-        <li><a href="programme.html" class="actif">Programme</a></li>
+        <li><a href="programme.html" aria-current="page">Programme</a></li>
         <li><a href="infos.html">Infos pratiques</a></li>
         <li><a href="inscription.html">Inscription</a></li>
       </ul>
@@ -27,84 +29,70 @@
 
 <section class="hero hero-small">
   <div class="hero-inner">
-    <span class="badge">Jour J</span>
+    <span class="badge">Déroulement envisagé</span>
     <h1>Le <em>programme</em></h1>
-    <p>Horaires, règlement, dossards, récompenses et partenaires.</p>
+    <p>Une journée rythmée par les séries, sous réserve des conditions de mer.</p>
   </div>
 </section>
 
 <main>
-  <div class="bloc">
-    <div class="titre"><small>Déroulé</small><h2>Programme de la journée</h2></div>
-    <div class="frise">
-      <div class="etape"><time>08h00</time><p>Ouverture du village et accueil des participants</p></div>
-      <div class="etape"><time>08h00 - 09h30</time><p>Retrait des dossards</p></div>
-      <div class="etape"><time>09h45</time><p>Briefing et échauffement collectif</p></div>
-      <div class="etape"><time>10h00</time><p>Départ de la course</p></div>
-      <div class="etape"><time>11h30</time><p>Arrivée des derniers relayeurs</p></div>
-      <div class="etape"><time>12h00</time><p>Remise des récompenses</p></div>
-      <div class="etape"><time>12h30</time><p>Collation et clôture</p></div>
+  <section class="bloc">
+    <div class="titre">
+      <small>Jour de compétition</small>
+      <h2>Programme prévisionnel</h2>
     </div>
-  </div>
+    <p class="note">Les horaires et la date restent à définir.</p>
+    <div class="frise">
+      <div class="etape"><b>01</b><p>Accueil des participants et vérification des dossiers</p></div>
+      <div class="etape"><b>02</b><p>Briefing sportif et consignes de sécurité</p></div>
+      <div class="etape"><b>03</b><p>Début des séries qualificatives, selon les conditions</p></div>
+      <div class="etape"><b>04</b><p>Phases finales</p></div>
+      <div class="etape"><b>05</b><p>Remise des récompenses et clôture</p></div>
+    </div>
+  </section>
 
-  <div class="bloc">
-    <div class="titre"><small>À savoir</small><h2>Règlement et organisation</h2></div>
+  <section class="bloc">
+    <div class="titre">
+      <small>À savoir</small>
+      <h2>Organisation et règlement</h2>
+    </div>
 
     <details open>
-      <summary>Règlement de la course</summary>
+      <summary>Règlement</summary>
       <div class="contenu">
-        <ul>
-          <li>Équipes composées d'un homme et d'une femme, majeurs.</li>
-          <li>Certificat médical de moins d'un an ou licence sportive valide obligatoire.</li>
-          <li>Passage de relais uniquement dans la zone prévue.</li>
-          <li>Respect du balisage et de l'environnement.</li>
-          <li>Respect des consignes des bénévoles et des secouristes.</li>
-          <li>L'organisation peut modifier le parcours ou annuler la course selon la météo.</li>
-        </ul>
+        <p>Le règlement officiel, les catégories, les critères de jugement et
+          les conditions d'admission restent à établir.</p>
       </div>
     </details>
 
     <details>
-      <summary>Dossards</summary>
-      <div class="contenu">Un dossard par coureur, à retirer sur présentation d'une pièce d'identité. Il se porte sur le devant, bien visible.</div>
-    </details>
-
-    <details>
-      <summary>Récompenses</summary>
+      <summary>Conditions de mer</summary>
       <div class="contenu">
-        <ul>
-          <li>Podium des 3 premiers duos</li>
-          <li>Lot pour chaque participant</li>
-          <li>Tirage au sort avec des lots offerts par les partenaires</li>
-        </ul>
+        <p>Le programme pourrait être modifié, reporté ou annulé selon les
+          conditions et les décisions de l'organisation.</p>
       </div>
     </details>
 
     <details>
-      <summary>Ravitaillement</summary>
-      <div class="contenu">Un point à mi-parcours (eau, fruits secs, fruits frais) et un point à l'arrivée.</div>
+      <summary>Sécurité</summary>
+      <div class="contenu">
+        <p>Les moyens de secours et les consignes de sécurité doivent être
+          définis avant la tenue éventuelle de l'événement.</p>
+      </div>
     </details>
 
     <details>
-      <summary>Sécurité et assistance</summary>
-      <div class="contenu">Une équipe de secouristes est présente sur le site. Des bénévoles sont placés aux points stratégiques du parcours.</div>
+      <summary>Récompenses et partenaires</summary>
+      <div class="contenu">
+        <p>Les récompenses et les partenaires sont à confirmer.</p>
+      </div>
     </details>
-  </div>
-
-  <div class="bloc">
-    <div class="titre"><small>Merci</small><h2>Sponsors et partenaires</h2></div>
-    <div class="sponsors">
-      <div class="sponsor">UFR STAPS - Paris Nanterre</div>
-      <div class="sponsor">Partenaire 1</div>
-      <div class="sponsor">Partenaire 2</div>
-      <div class="sponsor">Partenaire 3</div>
-    </div>
-  </div>
+  </section>
 </main>
 
 <footer>
-  <p><strong>Trail Duo Nanterre</strong> - Projet étudiant M2 STAPS MOS - Université Paris Nanterre</p>
-  <p>&copy; 2026 Claude Pueyo</p>
+  <p><strong>Teahupoʻo Surf</strong> — Projet étudiant fictif</p>
+  <p>© 2026 mereani Pueyo</p>
 </footer>
 
 </body>

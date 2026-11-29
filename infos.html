@@ -3,22 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Infos pratiques - Trail Duo Nanterre</title>
+  <title>Infos pratiques - Teahupoʻo Surf</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="bar">
-    <a class="brand" href="index.html">TRAIL<span>DUO</span></a>
+    <a class="brand" href="index.html">TEAHUPOʻO <span>SURF</span></a>
     <input type="checkbox" id="menu-toggle">
-    <label for="menu-toggle" class="burger" aria-label="Ouvrir le menu"><span></span></label>
-    <nav>
+    <label for="menu-toggle" class="burger" aria-label="Afficher ou masquer le menu">
+      <span></span>
+    </label>
+    <nav aria-label="Navigation principale">
       <ul>
         <li><a href="index.html">Présentation</a></li>
         <li><a href="evenement.html">L'événement</a></li>
         <li><a href="programme.html">Programme</a></li>
-        <li><a href="infos.html" class="actif">Infos pratiques</a></li>
+        <li><a href="infos.html" aria-current="page">Infos pratiques</a></li>
         <li><a href="inscription.html">Inscription</a></li>
       </ul>
     </nav>
@@ -27,74 +29,89 @@
 
 <section class="hero hero-small">
   <div class="hero-inner">
-    <span class="badge">Venir sur place</span>
+    <span class="badge">Préparer sa venue</span>
     <h1>Infos <em>pratiques</em></h1>
-    <p>Adresse, accès, parking et localisation.</p>
+    <p>Lieu envisagé, point GPS, accès et préparation.</p>
   </div>
 </section>
 
 <main>
-  <div class="bloc">
-    <div class="titre"><small>Le lieu</small><h2>Où et quand ?</h2></div>
+  <section class="bloc">
+    <div class="titre">
+      <small>Le lieu</small>
+      <h2>Où et quand ?</h2>
+    </div>
     <div class="grille">
-      <div class="carte">
-        <h3>Adresse</h3>
-        <p>Université Paris Nanterre<br>200 avenue de la République<br>92001 Nanterre</p>
-      </div>
-      <div class="carte">
+      <article class="carte">
+        <h3>Lieu envisagé</h3>
+        <p>Teahupoʻo, Tahiti, Polynésie française.<br>
+          Le site précis d'accueil reste à confirmer.</p>
+      </article>
+      <article class="carte">
         <h3>Date et horaires</h3>
-        <ul>
-          <li><strong>Date :</strong> [à compléter]</li>
-          <li><strong>Accueil :</strong> dès 08h00</li>
-          <li><strong>Départ :</strong> 10h00</li>
-        </ul>
-      </div>
-      <div class="carte">
-        <h3>Accès</h3>
-        <ul>
-          <li><strong>RER A :</strong> Nanterre-Université</li>
-          <li><strong>Transilien L :</strong> Nanterre-Université</li>
-          <li><strong>Vélo :</strong> arceaux à l'entrée</li>
-        </ul>
-      </div>
-      <div class="carte">
-        <h3>Parking</h3>
-        <p>Parking du campus, à confirmer avec l'organisation. Privilégiez les transports en commun.</p>
+        <p>À définir selon l'organisation et les conditions de mer.</p>
+      </article>
+      <article class="carte">
+        <h3>Accès et stationnement</h3>
+        <p>Les modalités d'accès, de transport et de stationnement seront
+          précisées si le projet se concrétise.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="bloc">
+    <div class="titre">
+      <small>Localisation</small>
+      <h2>Point GPS de Teahupoʻo</h2>
+    </div>
+    <div class="carte">
+      <p><strong>Coordonnées GPS :</strong> 17° 50′ 50″ S, 149° 16′ 02″ O
+        (<code>-17.84722, -149.26722</code>)</p>
+      <iframe
+        class="carte-gps"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-149.285%2C-17.865%2C-149.245%2C-17.835&amp;layer=mapnik&amp;marker=-17.84722%2C-149.26722"
+        title="Carte et point GPS de Teahupoʻo"
+        loading="lazy"></iframe>
+      <div class="btns">
+        <a class="btn"
+           href="https://www.openstreetmap.org/?mlat=-17.84722&amp;mlon=-149.26722#map=15/-17.84722/-149.26722"
+           target="_blank" rel="noopener noreferrer">Ouvrir sur la carte</a>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="bloc">
-    <div class="titre"><small>Localisation</small><h2>Localisation GPS</h2></div>
-    <p style="margin-bottom:1rem;color:var(--gris)">Coordonnées approximatives : 48.9050 N, 2.2150 E (à vérifier sur place).</p>
-    <iframe
-      src="https://www.openstreetmap.org/export/embed.html?bbox=2.205%2C48.900%2C2.225%2C48.910&amp;layer=mapnik"
-      title="Carte de localisation"></iframe>
-    <div class="btns">
-      <a class="btn" href="https://www.openstreetmap.org/search?query=Universit%C3%A9%20Paris%20Nanterre" target="_blank" rel="noopener">Ouvrir la carte</a>
+  <section class="bloc">
+    <div class="titre">
+      <small>Préparation</small>
+      <h2>À prévoir</h2>
     </div>
-  </div>
-
-  <div class="bloc">
-    <div class="titre"><small>Préparation</small><h2>À prévoir</h2></div>
     <div class="grille">
-      <div class="carte"><h3>Équipement</h3><p>Tenue de sport et chaussures adaptées au trail.</p></div>
-      <div class="carte"><h3>Documents</h3><p>Pièce d'identité et certificat médical ou licence.</p></div>
-      <div class="carte"><h3>Hydratation</h3><p>Bouteille ou gourde personnelle.</p></div>
+      <article class="carte">
+        <h3>Équipement</h3>
+        <p>Matériel de surf adapté ; exigences précises à confirmer.</p>
+      </article>
+      <article class="carte">
+        <h3>Documents</h3>
+        <p>Les justificatifs nécessaires seront précisés dans le règlement.</p>
+      </article>
+      <article class="carte">
+        <h3>Environnement</h3>
+        <p>Prévoyez une gourde et veillez à ne laisser aucun déchet sur place.</p>
+      </article>
     </div>
-  </div>
+  </section>
 
-  <div class="bloc">
+  <section class="bloc">
     <div class="carte">
       <h3>Contact</h3>
-      <p>Claude Pueyo - <a href="mailto:contact@exemple.fr">contact@exemple.fr</a></p>
+      <p>Coordonnées de l'organisation : à compléter.</p>
     </div>
-  </div>
+  </section>
 </main>
 
 <footer>
-  <p><strong>Trail Duo Nanterre</strong> - Projet étudiant M2 STAPS MOS - Université Paris Nanterre</p>
-  <p>&copy; 2026 Claude Pueyo</p>
+  <p><strong>Teahupoʻo Surf</strong> — Projet étudiant fictif</p>
+  <p>© 2026 mereani Pueyo</p>
 </footer>
 
 </body>
